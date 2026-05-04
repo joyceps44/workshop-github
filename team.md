@@ -3,7 +3,6 @@
 ## Participantes
 
 - Taisa Soares
-
+- Joyce Santos
 
 <!-- Adicione seu nome aqui! -->
-- Joyce Santos
